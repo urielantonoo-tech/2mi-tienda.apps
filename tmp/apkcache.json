@@ -1,0 +1,56 @@
+{
+  "METADATA_VERSION": 20002,
+  "allow_disabled_algorithms": false,
+  "app-debug.apk": {
+    "hash": "7ae041c67842b450b79be2efe8346d6df0a3eaa6e53600c344ee4e7f511287eb",
+    "hashType": "sha256",
+    "uses-permission": [
+      [
+        "android.permission.POST_NOTIFICATIONS",
+        null
+      ],
+      [
+        "android.permission.WAKE_LOCK",
+        null
+      ],
+      [
+        "android.permission.ACCESS_NETWORK_STATE",
+        null
+      ],
+      [
+        "android.permission.RECEIVE_BOOT_COMPLETED",
+        null
+      ],
+      [
+        "android.permission.FOREGROUND_SERVICE",
+        null
+      ],
+      [
+        "com.example.waterme.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        null
+      ]
+    ],
+    "uses-permission-sdk-23": [],
+    "features": [],
+    "icons_src": {},
+    "icons": {},
+    "antiFeatures": {},
+    "packageName": "com.example.waterme",
+    "versionCode": 1,
+    "name": "Water Me",
+    "versionName": "1.0",
+    "minSdkVersion": 24,
+    "targetSdkVersion": 35,
+    "nativecode": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86",
+      "x86_64"
+    ],
+    "sig": "d14d0d4874aefc98f4f62bcb0065fbcc",
+    "signer": "5ee2ddbfa1107221a6f7a6c06bf02a689a38bd9c12883399a60165a44bb30ec6",
+    "size": 9959332,
+    "apkName": "app-debug.apk",
+    "added": 1784068407.176616
+  }
+}
